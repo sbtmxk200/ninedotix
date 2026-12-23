@@ -9,4 +9,4 @@ Tactile and non-visual accessibility technology brand helping people who are bli
 - **Nine-Dot Braille & AI Non-Visual UI (9점 점자 & AI 비시각 UI)**: Expanding digital braille and screen-independent AI interfaces
 
 - Official Website: https://ninedotix.com
-- Contact: sbtmxk20@gmail.com
+- Contact: hello@ninedotix.com
